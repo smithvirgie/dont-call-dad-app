@@ -1,0 +1,17 @@
+{
+  "name": "Don't Call Dad",
+  "short_name": "Don't Call Dad",
+  "description": "DIY repair walkthroughs with a dad who is proud and also golfing.",
+  "start_url": "/dont-call-dad-app/",
+  "display": "standalone",
+  "background_color": "#f3eee4",
+  "theme_color": "#243E56",
+  "icons": [
+    {
+      "src": "/dont-call-dad-app/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

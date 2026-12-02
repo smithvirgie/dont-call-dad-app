@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Don't Call Dad">
+  <rect width="64" height="64" rx="14" fill="#243E56"/>
+  <path d="M16 28c0-7 7-12 16-12s16 5 16 12v6c0 4-3 7-7 8l-2 7-7-6h-6c-6 0-10-4-10-9z" fill="#F3EEE4"/>
+  <path d="M20 38c4 3 8 3 12 0c4 3 8 3 12 0" fill="none" stroke="#1C2430" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="26" cy="30" r="1.6" fill="#243E56"/>
+  <circle cx="36" cy="30" r="1.6" fill="#243E56"/>
+  <path d="M44 14l8-8" stroke="#C4513A" stroke-width="4" stroke-linecap="round"/>
+</svg>
