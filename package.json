@@ -1,0 +1,8 @@
+{
+  "name": "dont-call-dad-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/checkout.test.js"
+  }
+}

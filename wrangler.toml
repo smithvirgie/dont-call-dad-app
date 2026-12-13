@@ -1,0 +1,13 @@
+name = "dont-call-dad-verify"
+main = "functions/verify-checkout.mjs"
+compatibility_date = "2026-12-01"
+
+# Optional. Create it in the Cloudflare dashboard if you want the webhook to
+# keep a copy of paid session ids. The phone unlock does not read this.
+# [[kv_namespaces]]
+# binding = "PAID_SESSIONS"
+# id = "replace-with-the-kv-namespace-id"
+
+# Secrets, set with wrangler, never committed:
+#   npx wrangler secret put STRIPE_SECRET_KEY
+#   npx wrangler secret put STRIPE_WEBHOOK_SECRET
