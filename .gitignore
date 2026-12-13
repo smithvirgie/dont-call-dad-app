@@ -1,0 +1,5 @@
+node_modules/
+gift-signing-key.json
+*.giftkey.json
+playwright-report/
+test-results/
